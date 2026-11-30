@@ -43,7 +43,7 @@ This Udemy course covers:
 
 ## **4. Time Series Analysis and Forecasting Using Python**
 
-[Course Link](https://www.udemy.com/course/time-series-analysisandforecastingusingpython/)
+[Course Link](https://www.udemy.com/course/time-series-analysisandforecastingusingpython/) · [Course GitHub Repository](https://github.com/jsathish1990/time-series-analysis-and-forecasting-using-python)
 
 This Udemy course covers:
 
